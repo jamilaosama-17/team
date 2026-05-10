@@ -147,6 +147,108 @@ nav {
     transition: background 0.2s;
 }
 #controls button:hover { background: rgba(255,255,255,0.25); }
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media screen and (max-width: 768px) {
+
+    body{
+        overflow-x:hidden;
+        overflow-y:auto;
+        height:auto;
+    }
+
+    #scroll-track{
+        position:relative;
+        transform:none !important;
+    }
+
+    nav{
+        padding:10px 15px;
+        gap:10px;
+    }
+
+    .logo-container img{
+        width:50px;
+        height:50px;
+    }
+
+    .nav-title{
+        font-size:16px;
+        letter-spacing:1px;
+    }
+
+    .section{
+        height:auto;
+        min-height:100vh;
+        padding:100px 20px 40px;
+    }
+
+    .card{
+        flex-direction:column;
+        max-width:100%;
+        border-radius:20px;
+    }
+
+    .card img{
+        width:100%;
+        height:auto;
+        max-height:320px;
+        object-fit:cover;
+    }
+
+    .card-info{
+        padding:20px;
+        width:100%;
+    }
+
+    .card-name{
+        font-size:24px;
+        text-align:center;
+    }
+
+    .card-id{
+        text-align:center;
+        font-size:11px;
+    }
+
+    .divider{
+        margin:auto;
+    }
+
+    .card-role{
+        text-align:center;
+        font-size:14px;
+    }
+
+    .card-task{
+        margin:auto;
+        font-size:11px;
+    }
+
+    .popup-content{
+        width:90%;
+        max-width:350px;
+        padding:20px;
+    }
+
+    .popup img{
+        height:220px;
+    }
+
+    #controls{
+        bottom:15px;
+        right:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    #controls button{
+        padding:8px 12px;
+        font-size:11px;
+    }
+
+}
 </style>
 </head>
 <body>
